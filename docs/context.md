@@ -77,6 +77,8 @@ flowchart LR
     PICO -. Wi-Fi HTTP POST .-> SRV[Server]
 ```
 
+Full hookup, netlist, and breadboard map: [wiring.md](./wiring.md).
+
 ### Pump channel (×2)
 
 ```mermaid
@@ -127,7 +129,7 @@ flowchart TB
 
 ## 6. Pin map — Pico WH
 
-Full board specs and the official pinout photo: [raspberry-pi-pico-wh.md](./raspberry-pi-pico-wh.md).
+Full board specs and the official pinout photo: [raspberry-pi-pico-wh.md](./raspberry-pi-pico-wh.md). Complete hookup, pump channels, and breadboard map: [wiring.md](./wiring.md).
 
 | GPIO | Pico pin | Function |
 |---|---|---|
@@ -234,17 +236,7 @@ Legend: ✅ have · ⚠️ have, issue · ❌ need · 🔜 phase 2 · 🗑️ di
 
 ## 9. Breadboard check (no pump) — `hw_check.py`
 
-### Wiring
-
-| Part | Part pin | Pico pin (GPIO) |
-|---|---|---|
-| OLED | GND / VDD / SCK / SDA | 38 (GND) / 36 (3V3) / 7 (GP5) / 6 (GP4) |
-| Button Start | leg A → GPIO, leg B → GND | 17 (GP13) |
-| Button Back | leg A → GPIO, leg B → GND | 19 (GP14) |
-| EC11 | A / B / SW (commons → GND) | 14 (GP10) / 15 (GP11) / 16 (GP12) |
-| Red LED | anode → 150 Ω → GPIO, cathode → GND | 20 (GP15) |
-| Green LED | anode → 150 Ω → GPIO, cathode → GND | 21 (GP16) |
-| Pot (optional) | ends → 3V3 and AGND (33), wiper → | 32 (GP27) |
+Stage A hookup (Pico, OLED, buttons, encoder, LEDs, USB only) is in [wiring.md](./wiring.md#stage-a---ui-on-usb). Full netlist and diagrams: [wiring.md](./wiring.md).
 
 > Never connect an LED without its series resistor. Set `USE_LEDS = False` until resistors are available (or use 220–330 Ω).
 
@@ -416,9 +408,12 @@ Sent on every state change and every 5 s while in VACUUM.
 vaccum-pump/
 ├── README.md
 ├── docs/
-│   ├── bom.md
-│   ├── bench-test.md
-│   ├── wiring.md
+│   ├── context.md
+│   ├── wiring.md          # complete diagram + staged hookup
+│   ├── raspberry-pi-pico-wh.md
+│   ├── ssd1306-oled.md
+│   ├── bom.md             # not yet
+│   ├── bench-test.md      # not yet (procedure is §8 here)
 │   └── photos/
 ├── hardware/
 │   └── schematic/

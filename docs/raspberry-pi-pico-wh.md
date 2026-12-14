@@ -55,7 +55,7 @@ Pico WH matches Pico W electrically. Differences vs Pico W: fitted headers, JST 
 
 GPIO is **not 5 V tolerant**. Power OLED, encoder, and pot from **3V3**, never VBUS.
 
-This project feeds VSYS from the 5 V rail through an SS14, as in [context.md](./context.md).
+This project feeds VSYS from the 5 V rail through an SS14, as in [context.md](./context.md). Hookup: [wiring.md](./wiring.md).
 
 ## Pins used on the board (do not wire)
 

@@ -11,3 +11,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Raspberry Pi Pico WH specs and official pinout diagram in `docs/raspberry-pi-pico-wh.md`
 - SSD1306 0.96″ OLED (`GM009605`) specs and pinout diagram in `docs/ssd1306-oled.md`
+- Complete wiring diagram and staged breadboard instructions in `docs/wiring.md`

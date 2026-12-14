@@ -67,7 +67,7 @@ oled = ssd1306.SSD1306_I2C(128, 64, i2c, addr=0x3C)
 
 ## This project
 
-Countdown timer and settings UI. Error **E01** if the OLED is missing on I2C. Wiring check is in [context.md](./context.md) §9.
+Countdown timer and settings UI. Error **E01** if the OLED is missing on I2C. Full hookup is in [wiring.md](./wiring.md). Stage A check is in [context.md](./context.md) §9.
 
 | OLED pin | Pico pin (GPIO) |
 |----------|-----------------|
