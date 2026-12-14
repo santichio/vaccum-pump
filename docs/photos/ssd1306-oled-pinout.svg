@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" width="1000" height="900">
+  <rect width="1000" height="900" fill="#ffffff"/>
+  <text x="40" y="48" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#111111">0.96″ SSD1306 OLED Pinout</text>
+  <text x="40" y="74" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#555555">GM009605 / GM009605v4.3 · I2C · pin 1 at left, display facing you</text>
+
+  <!-- Module -->
+  <g transform="translate(340,110)">
+    <rect x="0" y="44" width="320" height="300" rx="8" fill="#1565c0" stroke="#0d47a1" stroke-width="2"/>
+    <circle cx="22" cy="66" r="10" fill="#eeeeee" stroke="#0d47a1" stroke-width="1.5"/>
+    <circle cx="298" cy="66" r="10" fill="#eeeeee" stroke="#0d47a1" stroke-width="1.5"/>
+    <circle cx="22" cy="322" r="10" fill="#eeeeee" stroke="#0d47a1" stroke-width="1.5"/>
+    <circle cx="298" cy="322" r="10" fill="#eeeeee" stroke="#0d47a1" stroke-width="1.5"/>
+    <rect x="28" y="100" width="264" height="160" rx="4" fill="#111111"/>
+    <text x="160" y="178" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#88aacc">128 × 64</text>
+    <text x="160" y="202" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#6688aa">SSD1306 I2C</text>
+    <rect x="86" y="0" width="22" height="44" rx="2" fill="#222222"/>
+    <rect x="128" y="0" width="22" height="44" rx="2" fill="#c62828"/>
+    <rect x="170" y="0" width="22" height="44" rx="2" fill="#1565c0"/>
+    <rect x="212" y="0" width="22" height="44" rx="2" fill="#2e7d32"/>
+    <g font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">
+      <text x="97" y="78" text-anchor="middle">1</text>
+      <text x="139" y="78" text-anchor="middle">2</text>
+      <text x="181" y="78" text-anchor="middle">3</text>
+      <text x="223" y="78" text-anchor="middle">4</text>
+    </g>
+    <text x="160" y="362" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#e3f2fd">GND · VDD · SCK · SDA</text>
+  </g>
+
+  <!-- Pin cards -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <rect x="40" y="500" width="220" height="88" rx="8" fill="#222222"/>
+    <text x="150" y="534" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">1  GND</text>
+    <text x="150" y="558" text-anchor="middle" font-size="13" fill="#dddddd">Ground</text>
+    <text x="150" y="576" text-anchor="middle" font-size="12" fill="#bbbbbb">Pico pin 38</text>
+
+    <rect x="273" y="500" width="220" height="88" rx="8" fill="#c62828"/>
+    <text x="383" y="534" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">2  VDD</text>
+    <text x="383" y="558" text-anchor="middle" font-size="13" fill="#ffcdd2">3.3 V supply</text>
+    <text x="383" y="576" text-anchor="middle" font-size="12" fill="#ffcdd2">Pico 3V3 pin 36</text>
+
+    <rect x="506" y="500" width="220" height="88" rx="8" fill="#1565c0"/>
+    <text x="616" y="534" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">3  SCK = SCL</text>
+    <text x="616" y="558" text-anchor="middle" font-size="13" fill="#bbdefb">I2C clock</text>
+    <text x="616" y="576" text-anchor="middle" font-size="12" fill="#bbdefb">Pico GP5 pin 7</text>
+
+    <rect x="740" y="500" width="220" height="88" rx="8" fill="#2e7d32"/>
+    <text x="850" y="534" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">4  SDA</text>
+    <text x="850" y="558" text-anchor="middle" font-size="13" fill="#c8e6c9">I2C data</text>
+    <text x="850" y="576" text-anchor="middle" font-size="12" fill="#c8e6c9">Pico GP4 pin 6</text>
+  </g>
+
+  <g font-family="Helvetica, Arial, sans-serif" font-size="14">
+    <rect x="40" y="616" width="920" height="244" rx="8" fill="#fafafa" stroke="#e0e0e0"/>
+    <text x="60" y="648" font-size="16" font-weight="700" fill="#111111">Notes</text>
+    <text x="60" y="678" fill="#333333">SCK on this PCB is I2C SCL, not SPI. Address on this unit is 0x3C.</text>
+    <text x="60" y="702" fill="#333333">No reset pin on the 4-pin header. Library reset pin = −1.</text>
+    <text x="60" y="726" fill="#333333">Power from Pico 3V3(OUT). Do not feed 5 V — Pico GPIO is not 5 V tolerant.</text>
+    <text x="60" y="750" fill="#333333">Other clones swap GND/VDD. Follow the silkscreen: GND · VDD · SCK · SDA.</text>
+    <text x="60" y="774" fill="#333333">Typical module size ~27.3 × 27.8 mm. Four M2 holes. Header pitch 2.54 mm.</text>
+    <text x="60" y="798" fill="#333333">Controller IC VDD is 1.65–3.3 V; the module board often accepts 3.3–5 V via an LDO.</text>
+    <text x="60" y="822" fill="#333333">This project uses 3.3 V only.</text>
+  </g>
+</svg>

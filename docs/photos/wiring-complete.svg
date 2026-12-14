@@ -1,0 +1,579 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2360" width="1600" height="2360">
+<rect x="0" y="0" width="1600" height="2360" rx="0" fill="#ffffff" />
+<text x="40" y="44" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#111111" >Vacuum station — complete wiring</text>
+<text x="40" y="70" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#555555" >Raspberry Pi Pico WH  ·  SSD1306 I2C OLED  ·  2× low-side MOSFET pump channels</text>
+<rect x="40" y="88" width="12" height="12" rx="2" fill="#212121" />
+<text x="56" y="99" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >GND</text>
+<rect x="95.8" y="88" width="12" height="12" rx="2" fill="#c62828" />
+<text x="111.8" y="99" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >+5 V</text>
+<rect x="158.2" y="88" width="12" height="12" rx="2" fill="#ef6c00" />
+<text x="174.2" y="99" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >3.3 V</text>
+<rect x="227.2" y="88" width="12" height="12" rx="2" fill="#2e7d32" />
+<text x="243.2" y="99" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >I2C SDA</text>
+<rect x="309.4" y="88" width="12" height="12" rx="2" fill="#1565c0" />
+<text x="325.4" y="99" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >I2C SCL</text>
+<rect x="391.59999999999997" y="88" width="12" height="12" rx="2" fill="#00838f" />
+<text x="407.59999999999997" y="99" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >Encoder</text>
+<rect x="473.79999999999995" y="88" width="12" height="12" rx="2" fill="#455a64" />
+<text x="489.79999999999995" y="99" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >Buttons</text>
+<rect x="556.0" y="88" width="12" height="12" rx="2" fill="#b71c1c" />
+<text x="572.0" y="99" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >Red LED</text>
+<rect x="638.2" y="88" width="12" height="12" rx="2" fill="#2e7d32" />
+<text x="654.2" y="99" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >Green LED</text>
+<rect x="733.6" y="88" width="12" height="12" rx="2" fill="#6a1b9a" />
+<text x="749.6" y="99" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >PWM / gate</text>
+<rect x="835.6" y="88" width="12" height="12" rx="2" fill="#ad1457" />
+<text x="851.6" y="99" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >ADC / pot</text>
+<rect x="931.0" y="88" width="12" height="12" rx="2" fill="#757575" />
+<text x="947.0" y="99" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >Phase 2</text>
+<rect x="1013.2" y="88" width="12" height="12" rx="2" fill="#e65100" />
+<text x="1029.2" y="99" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >Caution</text>
+<rect x="30" y="118" width="1540" height="150" rx="8" fill="#fafafa" stroke="#e0e0e0" stroke-width="1.5" />
+<text x="46" y="142" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#111111" >Power path — DC side only, no mains in the case</text>
+<rect x="50" y="168" width="150" height="72" rx="8" fill="#fff" stroke="#e65100" stroke-width="2" />
+<text x="125" y="200" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#e65100" >100–240 VAC</text>
+<line x1="200" y1="204" x2="220" y2="204" stroke="#c62828" stroke-width="2.5" stroke-linecap="round" />
+<polyline points="206.0,198 216.0,204 206.0,210" fill="#c62828" stroke="#c62828" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="220" y="168" width="150" height="72" rx="8" fill="#fff" stroke="#c62828" stroke-width="2" />
+<text x="295" y="196" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#c62828" >USB-C charger</text>
+<text x="295" y="216" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >5 V / 3 A</text>
+<line x1="370" y1="204" x2="410" y2="204" stroke="#c62828" stroke-width="2.5" stroke-linecap="round" />
+<polyline points="386.0,198 396.0,204 386.0,210" fill="#c62828" stroke="#c62828" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="410" y="168" width="150" height="72" rx="8" fill="#fff" stroke="#c62828" stroke-width="2" />
+<text x="485" y="196" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#c62828" >USB-C sink</text>
+<text x="485" y="216" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >5.1 kΩ CC1/CC2</text>
+<line x1="560" y1="204" x2="610" y2="204" stroke="#c62828" stroke-width="2.5" stroke-linecap="round" />
+<polyline points="581.0,198 591.0,204 581.0,210" fill="#c62828" stroke="#c62828" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="610" y="168" width="150" height="72" rx="8" fill="#fff" stroke="#455a64" stroke-width="2" />
+<text x="685" y="196" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#455a64" >MTS-102</text>
+<text x="685" y="216" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >center + 1 outer</text>
+<line x1="760" y1="204" x2="800" y2="204" stroke="#c62828" stroke-width="2.5" stroke-linecap="round" />
+<polyline points="776.0,198 786.0,204 776.0,210" fill="#c62828" stroke="#c62828" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="800" y="168" width="150" height="72" rx="8" fill="#fff" stroke="#e65100" stroke-width="2" />
+<text x="875" y="196" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#e65100" >polyfuse</text>
+<text x="875" y="216" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >2.5 A</text>
+<line x1="950" y1="204" x2="970" y2="204" stroke="#c62828" stroke-width="2.5" stroke-linecap="round" />
+<polyline points="956.0,198 966.0,204 956.0,210" fill="#c62828" stroke="#c62828" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="970" y="168" width="150" height="72" rx="8" fill="#fff" stroke="#c62828" stroke-width="2" />
+<text x="1045" y="196" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#c62828" >+5 V rail</text>
+<text x="1045" y="216" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >470 µF + 100 nF</text>
+<line x1="1120" y1="204" x2="1190" y2="204" stroke="#c62828" stroke-width="2.5" stroke-linecap="round" />
+<polyline points="1151.0,198 1161.0,204 1151.0,210" fill="#c62828" stroke="#c62828" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1190" y="168" width="150" height="72" rx="8" fill="#fff" stroke="#c62828" stroke-width="2" />
+<text x="1265" y="196" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#c62828" >SS14 → VSYS</text>
+<text x="1265" y="216" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >anode on 5 V</text>
+<line x1="1340" y1="204" x2="1390" y2="204" stroke="#c62828" stroke-width="2.5" stroke-linecap="round" />
+<polyline points="1361.0,198 1371.0,204 1361.0,210" fill="#c62828" stroke="#c62828" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1390" y="168" width="150" height="72" rx="8" fill="#fff" stroke="#1b5e20" stroke-width="2" />
+<text x="1465" y="196" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1b5e20" >Pico pin 39</text>
+<text x="1465" y="216" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >VSYS</text>
+<rect x="30" y="288" width="1540" height="650" rx="8" fill="#fafafa" stroke="#e0e0e0" stroke-width="1.5" />
+<text x="46" y="316" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#111111" >Pico WH pin map for this project  ·  USB at the top  ·  firmware uses GP numbers</text>
+<rect x="716" y="348" width="176" height="572" rx="10" fill="#1b5e20" stroke="#0d3d12" stroke-width="2" />
+<rect x="782.0" y="330" width="44" height="22" rx="2" fill="#cfd8dc" stroke="#90a4ae" stroke-width="1.5" />
+<text x="804.0" y="326" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#555555" >USB</text>
+<circle cx="746" cy="376" r="7" fill="#81c784" stroke="#e8f5e9" stroke-width="1.5"/>
+<text x="758" y="380" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="400" fill="#e8f5e9" >BOOTSEL</text>
+<rect x="776.0" y="558" width="56" height="56" rx="4" fill="#0d3d12" />
+<text x="804.0" y="590" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#e8f5e9" >RP2040</text>
+<text x="804.0" y="658" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" >Pico WH</text>
+<text x="804.0" y="678" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#e8f5e9" >this project</text>
+<rect x="774.0" y="876" width="60" height="26" rx="3" fill="#0d3d12" />
+<text x="804.0" y="894" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="400" fill="#e8f5e9" >CYW43439</text>
+<rect x="706" y="391" width="14" height="10" rx="1" fill="#eee" stroke="#333" stroke-width="0.8" />
+<text x="732" y="400" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >1</text>
+<text x="698" y="400" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#9e9e9e" >GP0</text>
+<rect x="706" y="417" width="14" height="10" rx="1" fill="#eee" stroke="#333" stroke-width="0.8" />
+<text x="732" y="426" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >2</text>
+<text x="698" y="426" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#9e9e9e" >GP1</text>
+<rect x="706" y="443" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="732" y="452" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >3</text>
+<rect x="661" y="439" width="35" height="18" rx="4" fill="#212121" />
+<text x="678.5" y="452" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >GND</text>
+<text x="657" y="452" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#212121" >GND</text>
+<line x1="706" y1="448" x2="698" y2="448" stroke="#212121" stroke-width="2.2" stroke-linecap="round" />
+<rect x="706" y="469" width="14" height="10" rx="1" fill="#eee" stroke="#333" stroke-width="0.8" />
+<text x="732" y="478" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >4</text>
+<text x="698" y="478" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#9e9e9e" >GP2</text>
+<rect x="706" y="495" width="14" height="10" rx="1" fill="#eee" stroke="#333" stroke-width="0.8" />
+<text x="732" y="504" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >5</text>
+<text x="698" y="504" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#9e9e9e" >GP3</text>
+<rect x="706" y="521" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="732" y="530" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >6</text>
+<rect x="625" y="517" width="71" height="18" rx="4" fill="#2e7d32" />
+<text x="660.5" y="530" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >OLED SDA</text>
+<text x="621" y="530" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#2e7d32" >GP4</text>
+<line x1="706" y1="526" x2="698" y2="526" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round" />
+<rect x="706" y="547" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="732" y="556" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >7</text>
+<rect x="625" y="543" width="71" height="18" rx="4" fill="#1565c0" />
+<text x="660.5" y="556" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >OLED SCL</text>
+<text x="621" y="556" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#1565c0" >GP5</text>
+<line x1="706" y1="552" x2="698" y2="552" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round" />
+<rect x="706" y="573" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="732" y="582" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >8</text>
+<rect x="661" y="569" width="35" height="18" rx="4" fill="#212121" />
+<text x="678.5" y="582" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >GND</text>
+<text x="657" y="582" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#212121" >GND</text>
+<line x1="706" y1="578" x2="698" y2="578" stroke="#212121" stroke-width="2.2" stroke-linecap="round" />
+<rect x="706" y="599" width="14" height="10" rx="1" fill="#eee" stroke="#333" stroke-width="0.8" />
+<text x="732" y="608" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >9</text>
+<text x="698" y="608" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#9e9e9e" >GP6</text>
+<rect x="706" y="625" width="14" height="10" rx="1" fill="#eee" stroke="#333" stroke-width="0.8" />
+<text x="732" y="634" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >10</text>
+<text x="698" y="634" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#9e9e9e" >GP7</text>
+<rect x="706" y="651" width="14" height="10" rx="1" fill="#eee" stroke="#333" stroke-width="0.8" />
+<text x="732" y="660" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >11</text>
+<text x="698" y="660" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#9e9e9e" >GP8</text>
+<rect x="706" y="677" width="14" height="10" rx="1" fill="#eee" stroke="#333" stroke-width="0.8" />
+<text x="732" y="686" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >12</text>
+<text x="698" y="686" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#9e9e9e" >GP9</text>
+<rect x="706" y="703" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="732" y="712" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >13</text>
+<rect x="661" y="699" width="35" height="18" rx="4" fill="#212121" />
+<text x="678.5" y="712" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >GND</text>
+<text x="657" y="712" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#212121" >GND</text>
+<line x1="706" y1="708" x2="698" y2="708" stroke="#212121" stroke-width="2.2" stroke-linecap="round" />
+<rect x="706" y="729" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="732" y="738" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >14</text>
+<rect x="646" y="725" width="50" height="18" rx="4" fill="#00838f" />
+<text x="671.0" y="738" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >ENC A</text>
+<text x="642" y="738" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#00838f" >GP10</text>
+<line x1="706" y1="734" x2="698" y2="734" stroke="#00838f" stroke-width="2.2" stroke-linecap="round" />
+<rect x="706" y="755" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="732" y="764" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >15</text>
+<rect x="646" y="751" width="50" height="18" rx="4" fill="#00838f" />
+<text x="671.0" y="764" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >ENC B</text>
+<text x="642" y="764" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#00838f" >GP11</text>
+<line x1="706" y1="760" x2="698" y2="760" stroke="#00838f" stroke-width="2.2" stroke-linecap="round" />
+<rect x="706" y="781" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="732" y="790" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >16</text>
+<rect x="639" y="777" width="57" height="18" rx="4" fill="#00838f" />
+<text x="667.5" y="790" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >ENC SW</text>
+<text x="635" y="790" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#00838f" >GP12</text>
+<line x1="706" y1="786" x2="698" y2="786" stroke="#00838f" stroke-width="2.2" stroke-linecap="round" />
+<rect x="706" y="807" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="732" y="816" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >17</text>
+<rect x="646" y="803" width="50" height="18" rx="4" fill="#455a64" />
+<text x="671.0" y="816" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >START</text>
+<text x="642" y="816" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#455a64" >GP13</text>
+<line x1="706" y1="812" x2="698" y2="812" stroke="#455a64" stroke-width="2.2" stroke-linecap="round" />
+<rect x="706" y="833" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="732" y="842" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >18</text>
+<rect x="661" y="829" width="35" height="18" rx="4" fill="#212121" />
+<text x="678.5" y="842" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >GND</text>
+<text x="657" y="842" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#212121" >GND</text>
+<line x1="706" y1="838" x2="698" y2="838" stroke="#212121" stroke-width="2.2" stroke-linecap="round" />
+<rect x="706" y="859" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="732" y="868" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >19</text>
+<rect x="654" y="855" width="42" height="18" rx="4" fill="#455a64" />
+<text x="675.0" y="868" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >BACK</text>
+<text x="650" y="868" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#455a64" >GP14</text>
+<line x1="706" y1="864" x2="698" y2="864" stroke="#455a64" stroke-width="2.2" stroke-linecap="round" />
+<rect x="706" y="885" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="732" y="894" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >20</text>
+<rect x="632" y="881" width="64" height="18" rx="4" fill="#b71c1c" />
+<text x="664.0" y="894" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >LED red</text>
+<text x="628" y="894" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#b71c1c" >GP15</text>
+<line x1="706" y1="890" x2="698" y2="890" stroke="#b71c1c" stroke-width="2.2" stroke-linecap="round" />
+<rect x="888" y="391" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="876" y="400" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >40</text>
+<text x="910" y="400" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#e65100" >VBUS</text>
+<rect x="944" y="387" width="86" height="18" rx="4" fill="#e65100" />
+<text x="987.0" y="400" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >leave open</text>
+<line x1="902" y1="396" x2="908" y2="396" stroke="#e65100" stroke-width="2.2" stroke-linecap="round" />
+<rect x="888" y="417" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="876" y="426" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >39</text>
+<text x="910" y="426" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#c62828" >VSYS</text>
+<rect x="944" y="413" width="93" height="18" rx="4" fill="#c62828" />
+<text x="990.5" y="426" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >5V via SS14</text>
+<line x1="902" y1="422" x2="908" y2="422" stroke="#c62828" stroke-width="2.2" stroke-linecap="round" />
+<rect x="888" y="443" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="876" y="452" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >38</text>
+<text x="910" y="452" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#212121" >GND</text>
+<rect x="937" y="439" width="35" height="18" rx="4" fill="#212121" />
+<text x="954.5" y="452" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >GND</text>
+<line x1="902" y1="448" x2="908" y2="448" stroke="#212121" stroke-width="2.2" stroke-linecap="round" />
+<rect x="888" y="469" width="14" height="10" rx="1" fill="#eee" stroke="#333" stroke-width="0.8" />
+<text x="876" y="478" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >37</text>
+<text x="910" y="478" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#9e9e9e" >3V3_EN</text>
+<rect x="888" y="495" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="876" y="504" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >36</text>
+<text x="910" y="504" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ef6c00" >3V3</text>
+<rect x="937" y="491" width="100" height="18" rx="4" fill="#ef6c00" />
+<text x="987.0" y="504" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >OLED ENC POT</text>
+<line x1="902" y1="500" x2="908" y2="500" stroke="#ef6c00" stroke-width="2.2" stroke-linecap="round" />
+<rect x="888" y="521" width="14" height="10" rx="1" fill="#eee" stroke="#333" stroke-width="0.8" />
+<text x="876" y="530" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >35</text>
+<text x="910" y="530" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#9e9e9e" >ADC_VREF</text>
+<rect x="888" y="547" width="14" height="10" rx="1" fill="#eee" stroke="#333" stroke-width="0.8" />
+<text x="876" y="556" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >34</text>
+<text x="910" y="556" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#9e9e9e" >GP28</text>
+<rect x="888" y="573" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="876" y="582" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >33</text>
+<text x="910" y="582" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#212121" >AGND</text>
+<rect x="944" y="569" width="64" height="18" rx="4" fill="#212121" />
+<text x="976.0" y="582" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >pot GND</text>
+<line x1="902" y1="578" x2="908" y2="578" stroke="#212121" stroke-width="2.2" stroke-linecap="round" />
+<rect x="888" y="599" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="876" y="608" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >32</text>
+<text x="910" y="608" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ad1457" >GP27</text>
+<rect x="944" y="595" width="78" height="18" rx="4" fill="#ad1457" />
+<text x="983.0" y="608" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >pot wiper</text>
+<line x1="902" y1="604" x2="908" y2="604" stroke="#ad1457" stroke-width="2.2" stroke-linecap="round" />
+<rect x="888" y="625" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="876" y="634" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >31</text>
+<text x="910" y="634" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#757575" >GP26</text>
+<rect x="944" y="621" width="64" height="18" rx="4" fill="#757575" />
+<text x="976.0" y="634" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >Phase 2</text>
+<line x1="902" y1="630" x2="908" y2="630" stroke="#757575" stroke-width="2.2" stroke-linecap="round" />
+<rect x="888" y="651" width="14" height="10" rx="1" fill="#eee" stroke="#333" stroke-width="0.8" />
+<text x="876" y="660" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >30</text>
+<text x="910" y="660" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#9e9e9e" >RUN</text>
+<rect x="888" y="677" width="14" height="10" rx="1" fill="#eee" stroke="#333" stroke-width="0.8" />
+<text x="876" y="686" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >29</text>
+<text x="910" y="686" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#9e9e9e" >GP22</text>
+<rect x="888" y="703" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="876" y="712" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >28</text>
+<text x="910" y="712" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#212121" >GND</text>
+<rect x="937" y="699" width="35" height="18" rx="4" fill="#212121" />
+<text x="954.5" y="712" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >GND</text>
+<line x1="902" y1="708" x2="908" y2="708" stroke="#212121" stroke-width="2.2" stroke-linecap="round" />
+<rect x="888" y="729" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="876" y="738" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >27</text>
+<text x="910" y="738" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#6a1b9a" >GP21</text>
+<rect x="944" y="725" width="57" height="18" rx="4" fill="#6a1b9a" />
+<text x="972.5" y="738" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >pump 2</text>
+<line x1="902" y1="734" x2="908" y2="734" stroke="#6a1b9a" stroke-width="2.2" stroke-linecap="round" />
+<rect x="888" y="755" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="876" y="764" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >26</text>
+<text x="910" y="764" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#6a1b9a" >GP20</text>
+<rect x="944" y="751" width="57" height="18" rx="4" fill="#6a1b9a" />
+<text x="972.5" y="764" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >pump 1</text>
+<line x1="902" y1="760" x2="908" y2="760" stroke="#6a1b9a" stroke-width="2.2" stroke-linecap="round" />
+<rect x="888" y="781" width="14" height="10" rx="1" fill="#eee" stroke="#333" stroke-width="0.8" />
+<text x="876" y="790" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >25</text>
+<text x="910" y="790" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#9e9e9e" >GP19</text>
+<rect x="888" y="807" width="14" height="10" rx="1" fill="#eee" stroke="#333" stroke-width="0.8" />
+<text x="876" y="816" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >24</text>
+<text x="910" y="816" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#9e9e9e" >GP18</text>
+<rect x="888" y="833" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="876" y="842" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >23</text>
+<text x="910" y="842" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#212121" >GND</text>
+<rect x="937" y="829" width="35" height="18" rx="4" fill="#212121" />
+<text x="954.5" y="842" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >GND</text>
+<line x1="902" y1="838" x2="908" y2="838" stroke="#212121" stroke-width="2.2" stroke-linecap="round" />
+<rect x="888" y="859" width="14" height="10" rx="1" fill="#eee" stroke="#333" stroke-width="0.8" />
+<text x="876" y="868" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >22</text>
+<text x="910" y="868" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#9e9e9e" >GP17</text>
+<rect x="888" y="885" width="14" height="10" rx="1" fill="#fdd835" stroke="#333" stroke-width="0.8" />
+<text x="876" y="894" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8f5e9" >21</text>
+<text x="910" y="894" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#2e7d32" >GP16</text>
+<rect x="944" y="881" width="78" height="18" rx="4" fill="#2e7d32" />
+<text x="983.0" y="894" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" >LED green</text>
+<line x1="902" y1="890" x2="908" y2="890" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round" />
+<text x="50" y="360" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#111111" >•  Do not wire GP23 / GP24 / GP25 / GP29 — wireless chip.</text>
+<text x="50" y="384" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#111111" >•  GPIO is 3.3 V only. OLED, encoder, pot on 3V3, never 5 V.</text>
+<text x="50" y="408" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#111111" >•  Do not feed the 5 V rail into VBUS (pin 40).</text>
+<text x="50" y="432" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#111111" >•  VSYS (pin 39) takes 5 V through SS14 (stripe toward Pico).</text>
+<text x="50" y="456" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#111111" >•  GND pins 3, 8, 13, 18, 23, 28, 38 are the same net.</text>
+<text x="50" y="480" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#111111" >•  AGND (pin 33) for the pot. Tie AGND to GND at the Pico.</text>
+<text x="50" y="504" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#111111" >•  Internal pull-ups on buttons, encoder A/B/SW.</text>
+<text x="50" y="528" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#111111" >•  LED series resistor is required. GPIO max 12 mA.</text>
+<text x="50" y="552" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#111111" >•  Gate 10 kΩ pull-down so pumps stay off at boot.</text>
+<text x="50" y="576" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#111111" >•  GP26 reserved for the pressure sensor (Phase 2).</text>
+<rect x="1180" y="350" width="370" height="128" rx="8" fill="#fff" stroke="#e0e0e0" stroke-width="1.5" />
+<rect x="1180" y="350" width="8" height="128" rx="0" fill="#1565c0" style="clip-path: inset(0 0 0 0)"/>
+<rect x="1180" y="350" width="370" height="32" rx="0" fill="#1565c0" />
+<text x="1196" y="372" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" >OLED  GM009605</text>
+<circle cx="1202" cy="395" r="5" fill="#212121"/>
+<text x="1216" y="398" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" >GND</text>
+<text x="1538" y="398" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >Pico 38 GND</text>
+<circle cx="1202" cy="417" r="5" fill="#ef6c00"/>
+<text x="1216" y="420" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" >VDD</text>
+<text x="1538" y="420" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >Pico 36 3V3</text>
+<circle cx="1202" cy="439" r="5" fill="#1565c0"/>
+<text x="1216" y="442" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" >SCK = SCL</text>
+<text x="1538" y="442" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >Pico 7 GP5</text>
+<circle cx="1202" cy="461" r="5" fill="#2e7d32"/>
+<text x="1216" y="464" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" >SDA</text>
+<text x="1538" y="464" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >Pico 6 GP4</text>
+<rect x="1180" y="490" width="370" height="128" rx="8" fill="#fff" stroke="#e0e0e0" stroke-width="1.5" />
+<rect x="1180" y="490" width="8" height="128" rx="0" fill="#00838f" style="clip-path: inset(0 0 0 0)"/>
+<rect x="1180" y="490" width="370" height="32" rx="0" fill="#00838f" />
+<text x="1196" y="512" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" >EC11 encoder</text>
+<circle cx="1202" cy="535" r="5" fill="#00838f"/>
+<text x="1216" y="538" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" >A / CLK</text>
+<text x="1538" y="538" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >Pico 14 GP10</text>
+<circle cx="1202" cy="557" r="5" fill="#00838f"/>
+<text x="1216" y="560" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" >B / DT</text>
+<text x="1538" y="560" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >Pico 15 GP11</text>
+<circle cx="1202" cy="579" r="5" fill="#00838f"/>
+<text x="1216" y="582" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" >SW</text>
+<text x="1538" y="582" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >Pico 16 GP12</text>
+<circle cx="1202" cy="601" r="5" fill="#212121"/>
+<text x="1216" y="604" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" >C / GND</text>
+<text x="1538" y="604" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >any Pico GND</text>
+<rect x="1180" y="630" width="370" height="128" rx="8" fill="#fff" stroke="#e0e0e0" stroke-width="1.5" />
+<rect x="1180" y="630" width="8" height="128" rx="0" fill="#455a64" style="clip-path: inset(0 0 0 0)"/>
+<rect x="1180" y="630" width="370" height="32" rx="0" fill="#455a64" />
+<text x="1196" y="652" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" >Buttons + LEDs</text>
+<circle cx="1202" cy="675" r="5" fill="#455a64"/>
+<text x="1216" y="678" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" >START</text>
+<text x="1538" y="678" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >GP13 pin 17 → GND</text>
+<circle cx="1202" cy="697" r="5" fill="#455a64"/>
+<text x="1216" y="700" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" >BACK</text>
+<text x="1538" y="700" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >GP14 pin 19 → GND</text>
+<circle cx="1202" cy="719" r="5" fill="#b71c1c"/>
+<text x="1216" y="722" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" >LED red 150 Ω</text>
+<text x="1538" y="722" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >GP15 pin 20 → LED → GND</text>
+<circle cx="1202" cy="741" r="5" fill="#2e7d32"/>
+<text x="1216" y="744" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" >LED green 150 Ω</text>
+<text x="1538" y="744" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >GP16 pin 21 → LED → GND</text>
+<rect x="1180" y="770" width="370" height="128" rx="8" fill="#fff" stroke="#e0e0e0" stroke-width="1.5" />
+<rect x="1180" y="770" width="8" height="128" rx="0" fill="#ad1457" style="clip-path: inset(0 0 0 0)"/>
+<rect x="1180" y="770" width="370" height="32" rx="0" fill="#ad1457" />
+<text x="1196" y="792" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" >Optional pot  ·  Phase 2</text>
+<circle cx="1202" cy="815" r="5" fill="#ef6c00"/>
+<text x="1216" y="818" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" >Pot 1</text>
+<text x="1538" y="818" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >Pico 36 3V3</text>
+<circle cx="1202" cy="837" r="5" fill="#ad1457"/>
+<text x="1216" y="840" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" >Pot 2 wiper</text>
+<text x="1538" y="840" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >Pico 32 GP27</text>
+<circle cx="1202" cy="859" r="5" fill="#212121"/>
+<text x="1216" y="862" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" >Pot 3</text>
+<text x="1538" y="862" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >Pico 33 AGND</text>
+<circle cx="1202" cy="881" r="5" fill="#757575"/>
+<text x="1216" y="884" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" >Pressure later</text>
+<text x="1538" y="884" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >Pico 31 GP26</text>
+<rect x="30" y="958" width="760" height="280" rx="8" fill="#fafafa" stroke="#e0e0e0" stroke-width="1.5" />
+<text x="46" y="982" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#111111" >Pump 1 channel</text>
+<text x="46" y="1002" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#6a1b9a" >GP20 · Pico pin 26 · PWM2 A</text>
+<line x1="60" y1="1028" x2="760" y2="1028" stroke="#c62828" stroke-width="3" stroke-linecap="round" />
+<text x="70" y="1020" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#c62828" >+5V</text>
+<line x1="60" y1="1208" x2="760" y2="1208" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+<text x="70" y="1224" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#212121" >GND</text>
+<circle cx="310" cy="1108" r="36" fill="#fff" stroke="#111111" stroke-width="2"/>
+<text x="310" y="1113" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#111111" >M</text>
+<text x="310" y="1160" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >pump</text>
+<line x1="310" y1="1072" x2="310" y2="1028" stroke="#c62828" stroke-width="2" stroke-linecap="round" />
+<circle cx="310" cy="1028" r="3.5" fill="#c62828"/>
+<text x="320" y="1044" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#c62828" >+</text>
+<line x1="310" y1="1144" x2="310" y2="1168" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<text x="320" y="1136" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#111111" >−</text>
+<line x1="220" y1="1028" x2="310" y2="1028" stroke="#c62828" stroke-width="2" stroke-linecap="round" />
+<circle cx="220" cy="1028" r="3.5" fill="#c62828"/>
+<line x1="220" y1="1028" x2="220" y2="1058" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<line x1="208" y1="1058" x2="232" y2="1058" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<line x1="208" y1="1066" x2="232" y2="1066" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<text x="200" y="1066" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >100n</text>
+<line x1="220" y1="1066" x2="220" y2="1168" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<line x1="220" y1="1168" x2="310" y2="1168" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<line x1="310" y1="1028" x2="400" y2="1028" stroke="#c62828" stroke-width="2" stroke-linecap="round" />
+<circle cx="400" cy="1028" r="3.5" fill="#c62828"/>
+<line x1="400" y1="1028" x2="400" y2="1076" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<polyline points="390,1096 410,1096 400,1076" fill="#fff" stroke="#111111" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="390" y1="1076" x2="410" y2="1076" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<text x="416" y="1090" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >SS14</text>
+<text x="416" y="1104" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="400" fill="#555555" >cathode to +5V</text>
+<line x1="400" y1="1096" x2="400" y2="1168" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<line x1="400" y1="1168" x2="310" y2="1168" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<circle cx="310" cy="1168" r="3.5" fill="#111111"/>
+<line x1="310" y1="1168" x2="590" y2="1168" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<line x1="590" y1="1168" x2="590" y2="1120" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<text x="598" y="1158" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >D</text>
+<line x1="580" y1="1120" x2="580" y2="1156" stroke="#111111" stroke-width="3" stroke-linecap="round" />
+<line x1="580" y1="1126" x2="590" y2="1126" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<line x1="580" y1="1150" x2="590" y2="1150" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<line x1="590" y1="1150" x2="590" y2="1208" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<circle cx="590" cy="1208" r="3.5" fill="#212121"/>
+<text x="598" y="1166" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >S</text>
+<line x1="572" y1="1138" x2="580" y2="1138" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<text x="562" y="1130" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >G</text>
+<line x1="460" y1="1138" x2="572" y2="1138" stroke="#6a1b9a" stroke-width="2" stroke-linecap="round" />
+<polyline points="390,1138 396,1130 408,1146 420,1130 432,1146 444,1130 456,1138" fill="none" stroke="#6a1b9a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="424" y="1124" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#6a1b9a" >100 Ω</text>
+<line x1="60" y1="1138" x2="390" y2="1138" stroke="#6a1b9a" stroke-width="2" stroke-linecap="round" />
+<text x="66" y="1130" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#6a1b9a" >GP20</text>
+<circle cx="540" cy="1138" r="3.5" fill="#6a1b9a"/>
+<line x1="540" y1="1138" x2="540" y2="1166" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<polyline points="540,1166 532,1172 548,1180 532,1188 548,1196 540,1202" fill="none" stroke="#212121" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="552" y="1188" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#212121" >10 kΩ</text>
+<line x1="540" y1="1202" x2="540" y2="1208" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<circle cx="540" cy="1208" r="3.5" fill="#212121"/>
+<text x="590" y="1002" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >AO3400A / IRLZ44N</text>
+<rect x="810" y="958" width="760" height="280" rx="8" fill="#fafafa" stroke="#e0e0e0" stroke-width="1.5" />
+<text x="826" y="982" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#111111" >Pump 2 channel</text>
+<text x="826" y="1002" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#6a1b9a" >GP21 · Pico pin 27 · PWM2 B</text>
+<line x1="840" y1="1028" x2="1540" y2="1028" stroke="#c62828" stroke-width="3" stroke-linecap="round" />
+<text x="850" y="1020" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#c62828" >+5V</text>
+<line x1="840" y1="1208" x2="1540" y2="1208" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+<text x="850" y="1224" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#212121" >GND</text>
+<circle cx="1090" cy="1108" r="36" fill="#fff" stroke="#111111" stroke-width="2"/>
+<text x="1090" y="1113" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#111111" >M</text>
+<text x="1090" y="1160" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >pump</text>
+<line x1="1090" y1="1072" x2="1090" y2="1028" stroke="#c62828" stroke-width="2" stroke-linecap="round" />
+<circle cx="1090" cy="1028" r="3.5" fill="#c62828"/>
+<text x="1100" y="1044" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#c62828" >+</text>
+<line x1="1090" y1="1144" x2="1090" y2="1168" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<text x="1100" y="1136" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#111111" >−</text>
+<line x1="1000" y1="1028" x2="1090" y2="1028" stroke="#c62828" stroke-width="2" stroke-linecap="round" />
+<circle cx="1000" cy="1028" r="3.5" fill="#c62828"/>
+<line x1="1000" y1="1028" x2="1000" y2="1058" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<line x1="988" y1="1058" x2="1012" y2="1058" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<line x1="988" y1="1066" x2="1012" y2="1066" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<text x="980" y="1066" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >100n</text>
+<line x1="1000" y1="1066" x2="1000" y2="1168" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<line x1="1000" y1="1168" x2="1090" y2="1168" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<line x1="1090" y1="1028" x2="1180" y2="1028" stroke="#c62828" stroke-width="2" stroke-linecap="round" />
+<circle cx="1180" cy="1028" r="3.5" fill="#c62828"/>
+<line x1="1180" y1="1028" x2="1180" y2="1076" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<polyline points="1170,1096 1190,1096 1180,1076" fill="#fff" stroke="#111111" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="1170" y1="1076" x2="1190" y2="1076" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<text x="1196" y="1090" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >SS14</text>
+<text x="1196" y="1104" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="400" fill="#555555" >cathode to +5V</text>
+<line x1="1180" y1="1096" x2="1180" y2="1168" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<line x1="1180" y1="1168" x2="1090" y2="1168" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<circle cx="1090" cy="1168" r="3.5" fill="#111111"/>
+<line x1="1090" y1="1168" x2="1370" y2="1168" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<line x1="1370" y1="1168" x2="1370" y2="1120" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<text x="1378" y="1158" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >D</text>
+<line x1="1360" y1="1120" x2="1360" y2="1156" stroke="#111111" stroke-width="3" stroke-linecap="round" />
+<line x1="1360" y1="1126" x2="1370" y2="1126" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<line x1="1360" y1="1150" x2="1370" y2="1150" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<line x1="1370" y1="1150" x2="1370" y2="1208" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<circle cx="1370" cy="1208" r="3.5" fill="#212121"/>
+<text x="1378" y="1166" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >S</text>
+<line x1="1352" y1="1138" x2="1360" y2="1138" stroke="#111111" stroke-width="2" stroke-linecap="round" />
+<text x="1342" y="1130" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >G</text>
+<line x1="1240" y1="1138" x2="1352" y2="1138" stroke="#6a1b9a" stroke-width="2" stroke-linecap="round" />
+<polyline points="1170,1138 1176,1130 1188,1146 1200,1130 1212,1146 1224,1130 1236,1138" fill="none" stroke="#6a1b9a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="1204" y="1124" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#6a1b9a" >100 Ω</text>
+<line x1="840" y1="1138" x2="1170" y2="1138" stroke="#6a1b9a" stroke-width="2" stroke-linecap="round" />
+<text x="846" y="1130" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#6a1b9a" >GP21</text>
+<circle cx="1320" cy="1138" r="3.5" fill="#6a1b9a"/>
+<line x1="1320" y1="1138" x2="1320" y2="1166" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<polyline points="1320,1166 1312,1172 1328,1180 1312,1188 1328,1196 1320,1202" fill="none" stroke="#212121" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="1332" y="1188" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#212121" >10 kΩ</text>
+<line x1="1320" y1="1202" x2="1320" y2="1208" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<circle cx="1320" cy="1208" r="3.5" fill="#212121"/>
+<text x="1370" y="1002" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >AO3400A / IRLZ44N</text>
+<rect x="30" y="1258" width="760" height="200" rx="8" fill="#fff" stroke="#e0e0e0" stroke-width="1.5" />
+<text x="46" y="1282" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#111111" >MOSFET packages — pin 1 at left, printing toward you</text>
+<text x="180" y="1320" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111111" >IRLZ44N  TO-220  (breadboard)</text>
+<rect x="110" y="1336" width="80" height="70" rx="2" fill="#263238" stroke="#111" stroke-width="1.5" />
+<rect x="130" y="1328" width="40" height="16" rx="0" fill="#90a4ae" stroke="#111" stroke-width="1" />
+<text x="150" y="1378" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="400" fill="#eceff1" >TAB = D</text>
+<rect x="126" y="1406" width="10" height="28" rx="0" fill="#bdbdbd" stroke="#111" stroke-width="1" />
+<text x="131" y="1448" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#6a1b9a" >G</text>
+<text x="131" y="1462" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="400" fill="#555555" >1</text>
+<rect x="150" y="1406" width="10" height="28" rx="0" fill="#bdbdbd" stroke="#111" stroke-width="1" />
+<text x="155" y="1448" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" >D</text>
+<text x="155" y="1462" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="400" fill="#555555" >2</text>
+<rect x="174" y="1406" width="10" height="28" rx="0" fill="#bdbdbd" stroke="#111" stroke-width="1" />
+<text x="179" y="1448" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#212121" >S</text>
+<text x="179" y="1462" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="400" fill="#555555" >3</text>
+<text x="500" y="1320" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111111" >AO3400A  SOT-23  (perfboard / adapter)</text>
+<rect x="470" y="1344" width="90" height="56" rx="4" fill="#263238" stroke="#111" stroke-width="1.5" />
+<circle cx="484" cy="1358" r="4" fill="#eceff1"/>
+<text x="515" y="1378" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#eceff1" >AO3400A</text>
+<rect x="458" y="1388" width="18" height="8" rx="0" fill="#bdbdbd" stroke="#111" stroke-width="1" />
+<rect x="554" y="1388" width="18" height="8" rx="0" fill="#bdbdbd" stroke="#111" stroke-width="1" />
+<rect x="506" y="1332" width="18" height="12" rx="0" fill="#bdbdbd" stroke="#111" stroke-width="1" />
+<text x="467" y="1416" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#6a1b9a" >1 G</text>
+<text x="563" y="1416" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#212121" >2 S</text>
+<text x="515" y="1328" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" >3 D</text>
+<rect x="810" y="1258" width="760" height="200" rx="8" fill="#fff" stroke="#e0e0e0" stroke-width="1.5" />
+<text x="826" y="1282" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#111111" >Passives, LEDs, switch — polarity</text>
+<rect x="830" y="1302" width="170" height="140" rx="6" fill="#fafafa" />
+<text x="915" y="1326" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" >SS14 / 1N5819</text>
+<text x="840" y="1350" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >Stripe = cathode.</text>
+<text x="840" y="1368" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >Flyback: stripe to +5 V.</text>
+<text x="840" y="1386" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >VSYS: stripe to pin 39.</text>
+<rect x="1010" y="1302" width="170" height="140" rx="6" fill="#fafafa" />
+<text x="1095" y="1326" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" >470 µF / 16 V</text>
+<text x="1020" y="1350" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >Stripe / − → GND.</text>
+<text x="1020" y="1368" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >+ mark → +5 V rail.</text>
+<text x="1020" y="1386" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >Sit next to the pumps.</text>
+<rect x="1190" y="1302" width="170" height="140" rx="6" fill="#fafafa" />
+<text x="1275" y="1326" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" >LED 5 mm</text>
+<text x="1200" y="1350" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >Long lead = anode.</text>
+<text x="1200" y="1368" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >Flat = cathode → GND.</text>
+<text x="1200" y="1386" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >Always use 150 Ω.</text>
+<rect x="1370" y="1302" width="170" height="140" rx="6" fill="#fafafa" />
+<text x="1455" y="1326" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#111111" >MTS-102</text>
+<text x="1380" y="1350" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >Center pin = common.</text>
+<text x="1380" y="1368" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >Center + one outer.</text>
+<text x="1380" y="1386" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#555555" >Confirm with a meter.</text>
+<rect x="30" y="1480" width="1540" height="300" rx="8" fill="#fafafa" stroke="#e0e0e0" stroke-width="1.5" />
+<text x="46" y="1506" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#111111" >Every net  ·  wire this table</text>
+<text x="50" y="1534" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111111" >Power</text>
+<text x="50" y="1558" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  USB-C VBUS → MTS-102 center</text>
+<text x="50" y="1582" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  MTS-102 outer → polyfuse</text>
+<text x="50" y="1606" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  polyfuse → +5 V rail</text>
+<text x="50" y="1630" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  USB-C GND → GND rail</text>
+<text x="50" y="1654" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  470 µF +  / 100 nF → +5 V</text>
+<text x="50" y="1678" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  470 µF − / 100 nF → GND</text>
+<text x="50" y="1702" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  SS14 anode → +5 V</text>
+<text x="50" y="1726" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  SS14 cathode → VSYS pin 39</text>
+<text x="430" y="1534" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111111" >OLED  3.3 V</text>
+<text x="430" y="1558" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  OLED GND → GND pin 38</text>
+<text x="430" y="1582" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  OLED VDD → 3V3 pin 36</text>
+<text x="430" y="1606" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  OLED SCK → GP5 pin 7</text>
+<text x="430" y="1630" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  OLED SDA → GP4 pin 6</text>
+<text x="430" y="1654" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  Address 0x3C, SCK is SCL</text>
+<text x="790" y="1534" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111111" >Controls  3.3 V</text>
+<text x="790" y="1558" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  ENC A → GP10 pin 14</text>
+<text x="790" y="1582" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  ENC B → GP11 pin 15</text>
+<text x="790" y="1606" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  ENC SW → GP12 pin 16</text>
+<text x="790" y="1630" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  ENC C / GND → GND</text>
+<text x="790" y="1654" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  START → GP13 pin 17, other leg GND</text>
+<text x="790" y="1678" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  BACK → GP14 pin 19, other leg GND</text>
+<text x="790" y="1702" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  Pot 1 → 3V3, 2 → GP27, 3 → AGND</text>
+<text x="1170" y="1534" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111111" >LEDs + pumps</text>
+<text x="1170" y="1558" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  GP15 — 150 Ω — LED red anode</text>
+<text x="1170" y="1582" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  LED red cathode → GND</text>
+<text x="1170" y="1606" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  GP16 — 150 Ω — LED green anode</text>
+<text x="1170" y="1630" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  LED green cathode → GND</text>
+<text x="1170" y="1654" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  GP20 — 100 Ω — Q1 gate, 10 kΩ to GND</text>
+<text x="1170" y="1678" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  GP21 — 100 Ω — Q2 gate, 10 kΩ to GND</text>
+<text x="1170" y="1702" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#111111" >·  Each motor + → +5 V, − → MOSFET drain</text>
+<rect x="30" y="1800" width="1540" height="168" rx="8" fill="#fff8e1" stroke="#ffe082" stroke-width="1.5" />
+<text x="46" y="1826" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#111111" >Build order</text>
+<text x="46" y="1852" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#111111" >1.  Stage A (USB only): Pico + OLED + buttons + encoder + LEDs. No 5 V rail, no MOSFETs, no pumps. Run hw_check.py.</text>
+<text x="46" y="1874" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#111111" >2.  Stage B: add USB-C sink, MTS-102, polyfuse, bulk cap, SS14 into VSYS. Measure +5 V and VSYS ≈ 4.6–5.0 V before anything else.</text>
+<text x="46" y="1896" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#111111" >3.  Stage C/D: fit gate pull-down first, then gate resistor, then MOSFET, then flyback + snubber, then the motor. PWM stays off until that order is done.</text>
+<text x="46" y="1918" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#111111" >4.  Firmware PWM 20 kHz on GP20 / GP21. Duty cap 80 % until the bench test allows 100 %. Logic-level MOSFET, gate from 3.3 V GPIO.</text>
+<text x="46" y="1940" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#111111" >5.  Pumps on 22 AWG (or JST-PH 2-pin). Signal and I2C on dupont jumpers. Keep motor snubber and flyback at the motor / MOSFET, not at the Pico.</text>
+<rect x="30" y="1990" width="1540" height="330" rx="8" fill="#fff" stroke="#e0e0e0" stroke-width="1.5" />
+<text x="46" y="2018" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#111111" >Diode, LED, and MOSFET orientation</text>
+<text x="86" y="2048" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111111" >Flyback diode</text>
+<text x="86" y="2072" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >SS14 / 1N5819 across each motor.</text>
+<text x="86" y="2090" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >Cathode (stripe) on motor + / +5 V.</text>
+<text x="86" y="2108" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >Anode on motor − / MOSFET drain.</text>
+<text x="86" y="2126" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >Wrong way = diode shorts the rail</text>
+<text x="86" y="2144" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >when the MOSFET turns on.</text>
+<text x="386" y="2048" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111111" >VSYS diode</text>
+<text x="386" y="2072" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >One SS14 from +5 V into VSYS.</text>
+<text x="386" y="2090" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >Anode on the 5 V rail.</text>
+<text x="386" y="2108" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >Cathode (stripe) on Pico pin 39.</text>
+<text x="386" y="2126" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >Lets USB and the 5 V rail coexist.</text>
+<text x="386" y="2144" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >Never inject 5 V into VBUS.</text>
+<text x="686" y="2048" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111111" >LED</text>
+<text x="686" y="2072" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >GPIO → 150 Ω → anode → cathode → GND.</text>
+<text x="686" y="2090" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >Long lead is the anode.</text>
+<text x="686" y="2108" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >Flat on the body is the cathode.</text>
+<text x="686" y="2126" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >No resistor = dead GPIO.</text>
+<text x="986" y="2048" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111111" >Gate network</text>
+<text x="986" y="2072" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >GPIO → 100 Ω → gate.</text>
+<text x="986" y="2090" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >10 kΩ from gate to source/GND.</text>
+<text x="986" y="2108" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >Pull-down first, then the MOSFET.</text>
+<text x="986" y="2126" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >Source to GND, drain to motor −.</text>
+<text x="1286" y="2048" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111111" >Bulk cap</text>
+<text x="1286" y="2072" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >470 µF / 16 V on the 5 V rail,</text>
+<text x="1286" y="2090" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >close to the pump wiring.</text>
+<text x="1286" y="2108" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >Stripe / − to GND.</text>
+<text x="1286" y="2126" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >100 nF ceramic in parallel.</text>
+<text x="1286" y="2144" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >100 nF also across each motor.</text>
+<text x="40" y="2340" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#555555" >vaccum-pump  ·  docs/photos/wiring-complete.svg  ·  pin map from context.md</text>
+</svg>

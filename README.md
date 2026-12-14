@@ -21,6 +21,8 @@ Work in this repository follows [CONTRIBUTING.md](./CONTRIBUTING.md). Notable ch
 | [CHANGELOG.md](./CHANGELOG.md) | Human-readable history ([Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/)) |
 | [AGENTS.md](./AGENTS.md) | Short pointer so coding agents follow CONTRIBUTING |
 | [LICENSE.md](./LICENSE.md) | MIT |
+| [docs/context.md](./docs/context.md) | Design notes, pin map, BOM, firmware plan |
+| [docs/wiring.md](./docs/wiring.md) | Complete wiring diagram and staged hookup |
 
 > [!IMPORTANT]
 > [CONTRIBUTING.md](./CONTRIBUTING.md) is the source of truth for how to work here. Git conventions live in the gitflow skill.
